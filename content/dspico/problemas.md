@@ -1,7 +1,7 @@
 ---
 title: "Problemas"
 BookIcon: aviso
-weight: 40
+weight: 41
 versions: ["Pico Launcher 1.3.0", "Pico Loader 1.7.1", "Firmware oficial 1.0.1"]
 reviewed: 2026-11-05
 ---
@@ -170,8 +170,9 @@ quedan para cuando la parte de DSi está, pero rota:
 Pico Loader cambia algunas partes de cada juego comercial para que funcione desde la microSD, y con este
 juego no pudo.
 
-1. Si es el error de arm7 y tienes trucos activados para ese juego, desactívalos: en Pico Launcher, pulsa
-   Y sobre el juego y luego X, que los desactiva todos. Con trucos, Pico Loader hace un cambio más ahí.
+1. Si es el error de arm7 y tienes trucos marcados para ese juego, desmárcalos: en Pico Launcher, pulsa
+   Y sobre el juego, luego X, que los desmarca todos, y otra vez Y para cerrar la lista. Con trucos, Pico
+   Loader hace un cambio más ahí.
 2. Actualiza Pico Loader, como en [Actualizar](primeros-pasos.md#actualizar).
 3. Comprueba la copia del juego con No-Intro. En los casos que respondió Gericom había una copia mala,
    versiones beta y un juego que lee el cartucho a su manera, Tropix!, arreglado en Pico Loader 1.4.0.
@@ -261,12 +262,11 @@ Los DSiWare también necesitan `biosnds7.rom` y, además, archivos de la memoria
 3DS, que esta guía todavía no explica. Si los tienes y se quedan en blanco, prueba con otra microSD: a
 dos usuarios con una DSi XL se les arregló así.
 
-### Un truco activado
+### Un truco marcado
 
-Los trucos que marcas en Pico Launcher se quedan activados para ese juego hasta que los desmarcas, y
-algunos impiden que arranque. Pasa sobre todo con los que quitan la protección anticopia: Pico Loader ya
-la quita por su cuenta con `aplist.bin`, y con el truco activado el juego se ha quedado en blanco a
-varios usuarios. Para desactivarlos, pulsa Y sobre el juego y luego X.
+Los trucos que marcas en Pico Launcher se quedan marcados para ese juego hasta que los desmarcas, y
+algunos impiden que arranque. Para desmarcarlos todos, pulsa Y sobre el juego, luego X y otra vez Y para
+cerrar la lista. Lo explica [El juego no arranca](trucos.md#el-juego-no-arranca), en «Trucos».
 
 ## Juegos que no funcionan
 
@@ -333,15 +333,8 @@ cartucho avisa de un error.
 
 ## Trucos
 
-Los trucos se abren con Y sobre un juego. Si sale «No cheats found.», puede ser que falte
-`_pico/usrcheat.dat`, que ese archivo no traiga el juego o que el juego sea un ROM hack o una traducción:
-Pico Launcher busca los trucos por el principio del archivo del juego, y esos lo cambian. Los trucos
-necesitan Pico Launcher 1.2.0 y Pico Loader 1.6.0 o posteriores; con un Pico Loader anterior no se
-aplican, y no sale ningún aviso.
-
-`usrcheat.dat` es la lista de trucos de DeadSkullzJr, y no viene con Pico Launcher. Si un truco no
-funciona, avísale en su hilo de GBAtemp diciendo la consola, el cartucho, el menú (Pico Launcher), el
-juego y qué truco falla.
+Los trucos tienen su propia página, [Trucos](trucos.md). Ahí está de dónde sale el archivo de trucos,
+cómo se usan y qué hacer si sale «No cheats found.» o un truco no funciona.
 
 ## Partidas
 

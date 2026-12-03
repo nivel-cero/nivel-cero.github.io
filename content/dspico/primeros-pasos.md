@@ -254,8 +254,9 @@ terminar, vuelve a ocultar el `_picoboot.nds` nuevo, porque no viene oculto.
 2. De `Pico_Launcher`, abre la carpeta `_pico/themes` y copia las carpetas que hay dentro (`material` y
    `raspberry`) en la carpeta `_pico/themes` de la microSD. Si la computadora pregunta, acepta
    reemplazarlas. No copies la carpeta `_pico` entera encima de la tuya: en Mac, el Finder la reemplaza y
-   borra todo lo que tenía dentro, también tus ajustes, que están en `_pico/settings.json`. Ese archivo no
-   viene en ninguna descarga: lo crea Pico Launcher la primera vez que arranca.
+   borra todo lo que tenía dentro, también tus ajustes (`_pico/settings.json`) y tus trucos
+   (`_pico/usrcheat.dat`). Ninguno de los dos viene en estas descargas. `settings.json` lo crea Pico
+   Launcher la primera vez que arranca, y `usrcheat.dat` lo pones tú.
 3. Copia el `LAUNCHER.nds` nuevo en la raíz, borra el `_picoboot.nds` viejo y cambia el nombre del nuevo
    a `_picoboot.nds`, igual que al instalar. Si se queda como `LAUNCHER.nds`, el cartucho no arranca.
 4. De `Pico_Loader_DSPICO`, copia los archivos dentro de `_pico` y acepta reemplazar los que ya están.
